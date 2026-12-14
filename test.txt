@@ -1,0 +1,25 @@
+package Test.Selenium; 
+import org.openqa.selenium.*;
+
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Ioncudos {
+
+public static void main(String[] args) {
+
+WebDriver d=new ChromeDriver();
+
+d.get("https://vvce.ion-education.in/login");
+
+d.findElement(By.id("username")).sendKeys ("YOUR_USERNAME");
+
+
+
+d.findElement(By.id("password")).sendKeys ("YOU R_PASSWORD");
+
+d.findElement(By.xpath("//button[@type= 'submit']")).click();
+
+System.out.println ("Login Successful");
+}
+}
